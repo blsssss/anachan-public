@@ -1,0 +1,37 @@
+Sep 22 15:56:58 ha0fpc unix_chkpwd[78530]: password check failed for user (ha0f)
+Sep 22 15:57:04 ha0fpc kernel: Bluetooth: hci0: Reset after hardware error failed (-61)
+Sep 22 15:57:04 ha0fpc kernel: Bluetooth: hci0: urb 0000000045c8ec1c failed to resubmit (2)
+Sep 22 15:57:06 ha0fpc kernel: Bluetooth: hci0: Reading Intel version command failed (-110)
+Sep 22 15:57:06 ha0fpc kernel: Bluetooth: hci0: urb 0000000099ce17c3 failed to resubmit (2)
+Sep 22 15:57:08 ha0fpc kernel: Bluetooth: hci0: Reading Intel version command failed (-110)
+Sep 22 15:57:09 ha0fpc kernel: Bluetooth: hci0: Reading supported features failed (-16)
+Sep 22 15:57:09 ha0fpc kernel: Bluetooth: hci0: Error reading debug features
+Sep 22 18:32:41 ha0fpc sddm[525]: Authentication error: SDDM::Auth::ERROR_INTERNAL "Process crashed"
+Sep 22 18:32:41 ha0fpc sddm[525]: Authentication error: SDDM::Auth::ERROR_INTERNAL "Process crashed"
+Sep 22 18:32:41 ha0fpc kernel: xdg-desktop-por[1092]: segfault at 64 ip 00007f3a1b1cf8ac sp 00007ffdab4840e0 error 6 in libwayland-client.so.0.23.1[58ac,7f3a1b1cd000+6000] likely on CPU 1 (core 1, socket 0)
+Sep 22 18:32:41 ha0fpc xdg-desktop-por[1072]: Error reading events from display: Broken pipe
+Sep 22 18:32:41 ha0fpc systemd[615]: xdg-desktop-portal-gtk.service: Failed with result 'exit-code'.
+Sep 22 18:32:41 ha0fpc systemd[615]: dbus-:1.2-org.flameshot.Flameshot@0.service: Failed with result 'exit-code'.
+Sep 22 18:32:41 ha0fpc systemd[615]: dbus-:1.2-org.telegram.desktop@0.service: Failed with result 'exit-code'.
+Sep 22 18:32:41 ha0fpc systemd[615]: xdg-desktop-portal-hyprland.service: Failed with result 'core-dump'.
+Sep 22 18:32:41 ha0fpc xdg-desktop-por[1052]: Failed to close session implementation: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not activate remote peer 'org.freedesktop.impl.portal.desktop.gtk': startup job failed
+Sep 22 18:32:41 ha0fpc wpa_supplicant[521]: nl80211: send_event_marker failed: Source based routing not supported
+Sep 22 18:32:41 ha0fpc dbus-broker-launch[468]: Activation request for 'org.freedesktop.nm_dispatcher' failed.
+Sep 22 18:32:41 ha0fpc NetworkManager[470]: <warn>  [1758555161.8267] dispatcher: (23) failed (after 0.004 sec): Could not activate remote peer 'org.freedesktop.nm_dispatcher': activation request failed: unit is invalid
+Sep 22 18:32:41 ha0fpc dbus-broker-launch[468]: Activation request for 'org.freedesktop.nm_dispatcher' failed.
+Sep 23 14:31:26 ha0fpc kernel: RAS: Correctable Errors collector initialized.
+Sep 23 14:31:27 ha0fpc kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Sep 23 14:31:27 ha0fpc kernel: cfg80211: failed to load regulatory.db
+Sep 23 14:31:29 ha0fpc kernel: Bluetooth: hci0: Reading supported features failed (-16)
+Sep 23 14:31:29 ha0fpc kernel: Bluetooth: hci0: Error reading debug features
+Sep 23 14:31:30 ha0fpc dbus-broker-launch[471]: Activation request for 'org.freedesktop.home1' failed: The systemd unit 'dbus-org.freedesktop.home1.service' could not be found.
+Sep 23 14:31:32 ha0fpc dbus-broker-launch[471]: Activation request for 'org.freedesktop.resolve1' failed: The systemd unit 'dbus-org.freedesktop.resolve1.service' could not be found.
+Sep 23 14:31:36 ha0fpc unix_chkpwd[617]: password check failed for user (ha0f)
+Sep 23 14:31:38 ha0fpc sddm[533]: Authentication error: SDDM::Auth::ERROR_AUTHENTICATION "Authentication failure"
+Sep 23 14:31:38 ha0fpc sddm[533]: Authentication for user  ""  failed
+Sep 23 14:31:38 ha0fpc sddm-greeter[581]: Message received from daemon: LoginFailed
+Sep 23 14:31:38 ha0fpc sddm-greeter[581]: Message received from daemon: LoginFailed
+Sep 23 14:31:44 ha0fpc polkitd[854]: Error opening rules directory: Error opening directory “/run/polkit-1/rules.d”: No such file or directory (g-file-error-quark, 4)
+Sep 23 14:31:44 ha0fpc polkitd[854]: Error opening rules directory: Error opening directory “/usr/local/share/polkit-1/rules.d”: No such file or directory (g-file-error-quark, 4)
+Sep 23 14:31:45 ha0fpc xdg-desktop-por[1063]: Realtime error: Could not get pidns for pid 1181: Could not fstatat ns/pid: Not a directory
+Sep 23 14:31:45 ha0fpc xdg-desktop-por[1063]: Realtime error: Could not get pidns for pid 1181: Could not fstatat ns/pid: Not a directory

@@ -1,0 +1,1 @@
+Sep 23 14:31:26 ha0fpc kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
